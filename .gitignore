@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+_autoreel_tmp_*/
+*.mp4
+*.mkv
+*.wav
+*.mp3
+error.txt
+render_error.txt
